@@ -11,7 +11,7 @@ body{
 
 main{
     background-color: white;
-    width: 400px;
+    max-width: 400px;
     height: 500px;
     margin: auto;
     margin-top: 50px;
@@ -29,6 +29,7 @@ form{
     justify-content: center;
     gap: 50px;
     width: 100%;
+    padding: 8px;
 }
 
 
